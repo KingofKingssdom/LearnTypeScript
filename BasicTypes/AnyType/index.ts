@@ -8,3 +8,4 @@ function run(): void {
     console.log("Con co dang chay");
 }
 run();
+

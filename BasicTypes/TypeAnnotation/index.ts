@@ -19,3 +19,9 @@ greeting = function (name: string) {
 console.log(greeting("Nam"));
 
 let counter = 0;
+
+function sum(a: number, b: number) {
+    return a + b;
+}
+console.log(sum(10, 20));
+

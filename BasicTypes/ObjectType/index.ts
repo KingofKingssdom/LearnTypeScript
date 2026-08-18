@@ -8,3 +8,5 @@ let employee: {
 console.log(employee);
 
 let array = [10, "T", 2, "Hai"];
+
+
