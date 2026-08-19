@@ -1,5 +1,5 @@
 enum Month {
-    Jan,
+    Jan = 4,
     Feb,
     Mar,
     Apr,

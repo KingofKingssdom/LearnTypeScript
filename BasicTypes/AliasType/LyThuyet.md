@@ -5,7 +5,7 @@ type alias = existingType;
 ```
 ## 1. Sử dụng với kiểu nguyên thủy
 ``` ts
-type Name: string;
+type Name = string;
 
 let firstName: Name;
 let lastName: Name;
