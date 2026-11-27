@@ -21,4 +21,5 @@ enum Month {
     May,
 }
 console.log(Month.Jan); // in ra là giá trị 12 thay vì mặc định là 0
+console.log(Month.Feb); // Các giá trị sẽ tự tăng lên tiếp theo là 13
 ```

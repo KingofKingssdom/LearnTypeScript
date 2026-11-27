@@ -5,7 +5,7 @@ Kiểu dữ liệu này giống như mảng nhưng có lưu ý là
 let skill: [string, number];
 skill = ["Progaming",5];
 ```
-+ Trong typescript 3.0 trở lên thì có thể sử dụng khai báo  thêm phần tử tùy chọn
++ Trong typescript 3.0 trở lên thì có thể sử dụng khai báo thêm phần tử tùy chọn
 ``` ts
 let bgColor, headerColor: [number, number, number, number?];
 bgColor = [0, 255, 255, 0.5];
